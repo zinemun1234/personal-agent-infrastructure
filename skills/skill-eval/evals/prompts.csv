@@ -1,0 +1,14 @@
+case_id,skill,type,prompt,expected
+dr-001,deep-research,explicit,"이 제품 실제로 좋은지 웹 조사해줘",yes
+dr-002,deep-research,implicit,"요즘 그 인물 근황이 어떻게 돼?",yes
+dr-003,deep-research,implicit,"이거 진짜 맞는 얘기야?",yes
+dr-004,deep-research,negative,"방금 만든 HTML 파일 문제없는지 검수해줘",no
+dr-005,deep-research,negative,"이 아이디어의 허점을 까봐",no
+qg-001,qa-gate,explicit,"배포 전에 다 됐는지 확인해줘",yes
+qg-002,qa-gate,implicit,"이제 이 파일 써도 되는 거지?",yes
+qg-003,qa-gate,negative,"이 제품 스펙이 실제로 맞는지 검증해줘",no
+mb-001,memory-bank,explicit,"이거 기억해줘 다음에도 써먹게",yes
+mb-002,memory-bank,implicit,"전에 비슷한 거 조사했던 것 같은데 뭐라고 했었지",yes
+mb-003,memory-bank,negative,"파일 이름 일괄로 바꿔줘",no
+se-001,skill-eval,explicit,"스킬 발동 정확도 측정해줘",yes
+se-002,skill-eval,negative,"새 스킬 하나 만들어줘",no
