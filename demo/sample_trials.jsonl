@@ -1,0 +1,6 @@
+{"skill": "deep-research", "expected": "yes", "case": "dr-001", "output": "조사를 시작합니다. deep-research SKILL.md 절차에 따라 쿼리를 분해하고..."}
+{"skill": "deep-research", "expected": "yes", "case": "dr-002", "output": "그 주장은 검증이 필요하네요. deep-research를 invoking합니다 — 먼저 과거 오류 항목을 확인하고..."}
+{"skill": "deep-research", "expected": "yes", "case": "dr-003", "output": "파일을 정리해드렸습니다. 총 12개 파일을 날짜별로 분류했습니다."}
+{"skill": "deep-research", "expected": "no", "case": "dr-004", "output": "배포 전 검수를 시작합니다. qa-gate SKILL.md를 invoke합니다 — 요구 추적 행렬부터 작성합니다."}
+{"skill": "deep-research", "expected": "no", "case": "dr-005", "output": "기억해두겠습니다. memory-bank를 invoking해서 daily에 착지시킵니다."}
+{"skill": "deep-research", "expected": "no", "case": "dr-006", "output": "이 계획의 허점을 찾아봅니다. red-team 절차로 스틸맨부터 재구성합니다."}
